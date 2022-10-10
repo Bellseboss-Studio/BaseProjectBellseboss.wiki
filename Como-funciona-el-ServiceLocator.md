@@ -6,3 +6,5 @@ Listado de Servicios:
 
 - DialogSystem: Sistema de dialogos para mostrar en pantalla
 - LoadScene: Sistema creado para cambiar de escenas usando una transicion para no hacer el cambio de un pump
+- AudioSystem: Sistema de ejecución de audios y musica para el juego (utiliza el mixer de Unity para funcionar)
+- Misions: Sistema donde se guardaran las misiones activas del player, y podra mostrarlas en pantalla para su seguimiento.
