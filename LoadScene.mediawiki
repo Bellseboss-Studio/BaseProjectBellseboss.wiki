@@ -14,5 +14,19 @@ En la función addListener del boton de jugar o start
 colocamos:
 
 ```
-asasas
+ServiceLocator.Instance.GetService<ILoadScene>().Close(() =>
+{
+	//configure more things
+	SceneManager.LoadScene(nextScene); 
+});
+```
+
+Escena2: Juego
+Usamos la funcion `Open` para abrir la cortina, y ejecutar configuraciones posteriores a esta. Por ejemplo inicializar al personaje y demas
+
+```
+ServiceLocator.Instance.GetService<ILoadScene>().Open(() =>
+{
+	//Start scripts custom
+});  
 ```
