@@ -5,7 +5,7 @@
   * [LoadScene](LoadScene)
   * AudioSystem
   * Misions
-* Funciones Genericas
+* [Funciones Genericas](Funcionalidades-de-Escenas)
   * ObjetosInteractuables
   * Inventario
 * Player
