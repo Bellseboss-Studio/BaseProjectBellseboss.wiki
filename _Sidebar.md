@@ -6,5 +6,6 @@
   * AudioSystem
   * Misions
 * Funciones Genericas
-  * Organización de carpetas
+  * ObjetosInteractuables
+  * Inventario
 * Player
