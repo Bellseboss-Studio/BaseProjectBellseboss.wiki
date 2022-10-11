@@ -1,4 +1,4 @@
-* [Indroducción](/)
+* [Indroducción](https://github.com/Bellseboss-Studio/BaseProjectBellseboss/wiki/)
   * [Organización de carpetas](Organización-de-carpetas)
 * [ServiceLocator](Como-funciona-el-ServiceLocator)
   * DialogSystem
